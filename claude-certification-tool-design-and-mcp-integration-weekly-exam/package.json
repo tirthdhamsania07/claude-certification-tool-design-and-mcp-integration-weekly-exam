@@ -1,0 +1,20 @@
+{
+  "name": "weekly-exam-cancel-order",
+  "version": "1.0.0",
+  "description": "Week 2 practical: an MCP-style cancel_order(input, orders) tool handler in TypeScript with ordered validation rules, structured errors, sample calls and tests.",
+  "scripts": {
+    "start": "tsx src/sample.ts",
+    "sample": "tsx src/sample.ts",
+    "test": "tsx tests/cancel-order.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}
