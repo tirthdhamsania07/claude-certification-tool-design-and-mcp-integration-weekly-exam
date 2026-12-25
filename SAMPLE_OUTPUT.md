@@ -1,11 +1,5 @@
 # Sample output and test output (C2)
 
-Paste the two blocks below into **C2** of the Week 2 test.
-
-- **Sample run command:** `npm start` (`tsx src/sample.ts`)
-- **Test run command:** `npm test` (`tsx tests/cancel-order.test.ts`)
-- **Result:** 8 sample calls executed in order; 39/39 tests passed.
-
 ## 1. Sample run on the exam orders and calls
 
 ```text
