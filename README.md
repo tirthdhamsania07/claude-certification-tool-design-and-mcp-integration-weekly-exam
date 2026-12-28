@@ -111,7 +111,7 @@ npm run typecheck  # optional TypeScript check
 ## Submission notes (C1–C4)
 
 - **C1 — code link:** push this folder to a GitHub repo/gist or upload it to Google Drive and paste the link.
-- **C2 — output:** paste the two blocks from [`SAMPLE_OUTPUT.md`](./SAMPLE_OUTPUT.md) (sample run + test output).
+- **C2 — output:** paste the terminal output from [`SAMPLE_OUTPUT.md`](./SAMPLE_OUTPUT.md) (`npm start` sample run + `npm test` output).
 - **C3 — recording (3–5 min):** show `src/tools/cancel-order.ts` and walk through the rule order; run `npm start` to show the 8 calls; run `npm test`; explain why call 3 is `INVALID_INPUT` (blank reason checked first), why call 5 is `INVALID_INPUT` (no trimming/case folding), and why refused calls leave orders unchanged.
 - **C4 — bug / wrong assumption (use your own words):** the traps worth mentioning are the validation-order precedence (rule 1 before lookup and status, so a delivered order with a blank reason is `INVALID_INPUT`, not `NOT_CANCELLABLE`), and malformed IDs such as `ord55746` being rejected rather than normalised into `ORD-55746`. Pick the one that matches what actually tripped you up while writing or recording.
 

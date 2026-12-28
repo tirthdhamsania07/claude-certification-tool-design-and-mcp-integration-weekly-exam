@@ -1,14 +1,10 @@
-# Sample output and test output (C2)
-
-## 1. Sample run on the exam orders and calls
-
-```text
+> npm start
 
 > weekly-exam-cancel-order@1.0.0 start
 > tsx src/sample.ts
 
 cancel_order - Week 2 practical sample run
-Date: 2026-12-25T10:28:54.830Z
+Date: 2026-12-28T11:01:23.848Z
 
 Orders before:
 {
@@ -85,17 +81,14 @@ Orders after:
     "status": "delivered"
   }
 }
-```
 
-## 2. Test output
-
-```text
+> npm test
 
 > weekly-exam-cancel-order@1.0.0 test
 > tsx tests/cancel-order.test.ts
 
 cancel_order - test log
-Date:    2026-12-25T10:28:46.409Z
+Date:    2026-12-28T11:01:24.486Z
 Command: npm test   (tsx tests/cancel-order.test.ts)
 Handler: cancel_order(input, orders) from src/tools/cancel-order.ts
 
@@ -144,4 +137,3 @@ PASS  T38 next_step tells the model exactly what to fix for each error
 PASS  T39 messages name the offending value or order
 
 RESULT 39/39 checks passed, 0 failed
-```
